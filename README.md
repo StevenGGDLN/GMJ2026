@@ -6,7 +6,7 @@ Met dit script maak je met behulp van een configuratie in Excel en een template 
 
 > 1.  Klik rechtsboven op de pagina op de groene knop met de tekst `<> Code`. Kies dan onderaan in het drop down-menu de optie `Download ZIP`. Pak het ZIP bestand uit in de locatie van waaruit je wilt werken.
 > 2.  Open in de uitgepakte map het R Project file genaamd `reports.Rproj`. Open nu vanuit R of vanuit diezelfde map het hoofdscript `create_reports.R`
-> 3.  Volg de instructies die in het script `create_reports.R` staan om een voorbeeld rapportage op basis van nepdata uit te draaien. In deze voorbeeldrapportage zie je welke mogelijkheden het script heeft. Het template en de configuratie die voor dit voorbeeld worden gebruikt vind je terug in de map `example`. De nepdata staat in de map `data`.
+> 3.  Volg de instructies die in het script `create_reports.R` staan om een rapportage op basis van (nep)data uit te draaien. Het template en de configuratie die voor het uitdraaien hiervan worden gebruikt vind je terug in de map `GMJ`. Plaats je dataset in de map `data` en verwijs hiernaar in de Excel-configuratie.
 > 4.  Dubbelcheck altijd je output (eventueel steekproefsgewijs) met bijvoorbeeld SPSS output.
 
 ## Patch Notes
