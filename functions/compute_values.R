@@ -1,12 +1,16 @@
 # Functie die cijfers berekent voor een specifieke regel in de slideconfiguratie
-compute_values <- function(data, Nvar = 20, Ncel = 2, ...) {
+compute_values <- function(data, Nvar = 30, Ncel = 2, ...) {
   
   params <- data.frame(...)
   
+#De tweede regel van onderstaande code kun je weghalen als je toch wil toestaan dat KLAS 0 is. De rest wel laten staan.  
   data_filtered <- data %>%
-    filter(KLAS != 0) %>% # TIJDELIJKE OPLOSSING, MOET OPGELOST WORDEN IN DE DATA NIET IN HET SCRIPT
-    filter(.[[params$dim_var]] %in% params$dim_val & .[[params$time_var]] %in% params$time_val) %>%
-    select(all_of(setdiff(c(params$time_var, params$var, params$grouping1, params$grouping2, params$weight_var), NA)))
+    {if ("KLAS" %in% names(.)) filter(., KLAS != 0) else .} %>%
+    filter(.[[params$dim_var]] %in% params$dim_val &
+             .[[params$time_var]] %in% params$time_val) %>%
+    select(all_of(setdiff(c(params$time_var, params$var,
+                            params$grouping1, params$grouping2,
+                            params$weight_var), NA)))
   
   data_filtered %>%
     group_by(across(all_of(setdiff(c(params$time_var, params$var, params$grouping1, params$grouping2), NA)))) %>%
