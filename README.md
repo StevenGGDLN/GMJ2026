@@ -16,6 +16,8 @@ Met dit script maak je met behulp van een configuratie in Excel en een template 
 -   Toevoegingen
     -   slideconfiguratie voor GMJ basisrapportage \`1. config GMJ`\ toegevoegd die kan worden gekoppeld aan \`2. Template rapportage GMJ`\
     -   Nieuwe functie type_info toegevoegd waarmee gegevens uit Excelsheet 'Info' uit het configuratiebestand rechtstreeks aan de rapportage kunnen worden toegevoegd.
+    -   Kleine wijziging in functie compute_values waardoor er geen foutmelding meer komt als er in de dataset geen variabele KLAS voorkomt. Cijfers voor KLAS=0 worden nog steeds niet getoond.
+    -   Kleine wijziging in type_linechart waardoor basislijn en referentielijn de juiste kleuren krijgen.
     -   Functie type_linechart aangepast zodat bij grafieken de locatie waarop cijfers getoond worden niet alleen verticaal maar ook horizontaal van het bijbehorende punt op de lijn kan afwijken.
     -   Kleuren GMJ als standaard ingesteld in layout
 
