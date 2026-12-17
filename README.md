@@ -1,6 +1,6 @@
 PowerPoint rapportages vanuit Excel
 
-Met dit script maak je met behulp van een configuratie in Excel en een template in PowerPoint geautomatiseerd Powerpoint rapportages aan.
+Met dit script maak je met behulp van een configuratie in Excel en een template in PowerPoint geautomatiseerd Powerpoint rapportages aan voor GMJ 2026. Als je trends wil weergeven heb je ook een trendbestand nodig.
 
 ## Stappenplan voor uitdraaien van een rapportage
 
